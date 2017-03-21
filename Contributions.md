@@ -1,6 +1,6 @@
 
 
-Create issue for appropriate project.
+Create issue here https://01.org/jira/projects/IAHWC/issues/IAHWC-20?filter=allopenissues.
 
 Send in a pull request and assign a reviewer (kalyankondapally).
 
