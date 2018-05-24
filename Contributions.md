@@ -4,7 +4,7 @@ Create issue here https://01.org/jira/projects/IAHWC/issues/IAHWC-20?filter=allo
 
 Send in a pull request and assign a reviewer (kalyankondapally).
 
-Feel free to ping/discuss in IRC #android-ia
+Feel free to ping/discuss in IRC #projectceladon
 
 ##Commit Template:
 
