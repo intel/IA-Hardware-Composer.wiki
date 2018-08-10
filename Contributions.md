@@ -26,9 +26,9 @@ REVERTME: Summary of the workaround
 ## Coding style
 Ensure that your change conforms with the Google C++ style guide. Running the following command before commit will show you if any changes are needed: 
 
-git diff | clang-format-diff-3.5 -p 1 -style=file
+git diff | clang-format-diff-3.9 -p 1 -style=file
 
 If you are happy with the changes, running following command will apply the changes:
 
-git diff | clang-format-diff-3.5 -p 1 -style=file -i
+git diff | clang-format-diff-3.9 -p 1 -style=file -i
 
