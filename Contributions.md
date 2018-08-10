@@ -32,3 +32,6 @@ If you are happy with the changes, running following command will apply the chan
 
 git diff | clang-format-diff-3.9 -p 1 -style=file -i
 
+If you have committed the code, you can run
+git show HEAD | clang-format-diff-3.9 -p 1 -style=file -i
+it will change the coding style for top commit
