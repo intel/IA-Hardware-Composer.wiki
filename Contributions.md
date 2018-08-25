@@ -7,7 +7,7 @@ At any point during this process, feel free to ping / discuss on IRC FreeNode #p
 * Make sure you can successfully build your branch locally -- addressing any errors
 * If all commits are related, squash them into one commit
   * if all commits are not related, they should be separated and submitted as multiple PRs
-* Create an issue here: [IAHWC Issue Tracker](https://jira01.devtools.intel.com/projects/GSE/issues/GSE-1654?filter=allopenissues)
+* Create an issue here: [IAHWC Github Issue Tracker](https://github.com/intel/IA-Hardware-Composer/issues)
 
 
 #### Conformance and Documentation Requirements
