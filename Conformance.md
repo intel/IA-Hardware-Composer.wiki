@@ -42,7 +42,7 @@ Subject -- a title for the patch (<50 characters)
 
 Detailed description
 
-Jira: (link to JIRA issue)
+Jira: (link to JIRA issue) and or Github: (#)
 Test: (what tests are expected to pass)
 Signed-off-by: (Author name & author email address)
 ```
@@ -52,9 +52,9 @@ Signed-off-by: (Author name & author email address)
 Fix main transporters
 
 Realignment of the pattern buffers, ensuring that transported
-biological matter matterializes in the correct sequence.
+biological matter materializes in the correct sequence.
 
-Jira: [NCC-1701](direct link to Jira issue)
+Jira: [NCC-1701](direct link to Jira issue) & Github: #1701
 Tests: Successful transport of tribbles
 Signed-off-by: Montgomery Scott <scotty@federation.com>
 ```
