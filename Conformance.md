@@ -11,9 +11,11 @@ page](http://manpages.ubuntu.com/manpages/xenial/man1/cppcheck.1.html)
 
 
 ## clang-format
-Ensure that your change conforms with the Google C++ style guide.
+Ensures that your change conforms with our C++ style guide.
 
-Running the following command before commit will show you if any changes are needed:
+**Prior to committing your changes:**
+
+Running the following commands before commit will show you if any changes are needed:
 
 ```bash
 git diff | clang-format-diff-3.9 -p 1 -style=file
@@ -24,12 +26,20 @@ If you are happy with the changes, running the following command will apply them
 ```bash
 git diff | clang-format-diff-3.9 -p 1 -style=file -i
 ```
+-----------------------------------------------------------------------------
 
-**If you have already commited the code, you can run:**
+**If you have already committed the code, you can run:**
 ```bash
 git show HEAD | clang-format-diff-3.9 -p 1 -style=file -i
 ```
-This will change the coding style of the top commit.
+This will change the coding style of the top commit. You can view the changes made by running:
+```bash
+git diff
+```
+The changes then must be committed. You can add them to your top commit by running:
+```bash
+git commit --amend -sa
+```
 
 
 ## Commit messages
