@@ -32,7 +32,7 @@ git diff | clang-format-diff-3.9 -p 1 -style=file -i
 ```bash
 git show HEAD | clang-format-diff-3.9 -p 1 -style=file -i
 ```
-This will change the coding style of the top commit. You can view the changes made by running:
+This will change the coding style of the top commit. **Note: This will _not_ commit the changes made.** You can view the changes by running:
 ```bash
 git diff
 ```
