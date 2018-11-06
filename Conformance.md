@@ -45,7 +45,7 @@ git commit --amend -sa
 ## Commit messages
 
 Commit messages should follow the format guidelines outlined below. 
-**Note: Jira: -> Tracked-On: & Change-Id: are recent additions to the requirements
+**Note: Jira: -> Tracked-On: & Change-Id: are recent additions to the requirements**
 
 #### commit message expected format:
 ```bash
