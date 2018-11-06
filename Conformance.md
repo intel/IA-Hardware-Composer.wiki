@@ -44,7 +44,8 @@ git commit --amend -sa
 
 ## Commit messages
 
-Commit messages should follow the format guidelines outlined below.
+Commit messages should follow the format guidelines outlined below. 
+**Note: Jira: -> Tracked-On: & Change-Id: are recent additions to the requirements
 
 #### commit message expected format:
 ```bash
@@ -52,7 +53,8 @@ Subject -- a title for the patch (<50 characters)
 
 Detailed description
 
-Jira: (link to JIRA issue) and or Github: (#)
+Change-Id: (gerrit change id # -- may be left blank)
+Tracked-On: (direct link to JIRA issue) and / or (direct link to Github PR#)
 Test: (what tests are expected to pass)
 Signed-off-by: (Author name & author email address)
 ```
@@ -64,7 +66,8 @@ Fix main transporters
 Realignment of the pattern buffers, ensuring that transported
 biological matter materializes in the correct sequence.
 
-Jira: [NCC-1701](direct link to Jira issue) & Github: #1701
+Change-Id: 12345678987654321
+Tracked-On: Jira - NCC-1701 & Github - #1701
 Tests: Successful transport of tribbles
 Signed-off-by: Montgomery Scott <scotty@federation.com>
 ```
