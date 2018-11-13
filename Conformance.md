@@ -49,7 +49,7 @@ Commit messages should follow the format guidelines outlined below.
 
 #### commit message expected format:
 ```bash
-Subject -- a title for the patch (<50 characters)
+A title for the patch (<50 characters)
 
 Detailed description
 
