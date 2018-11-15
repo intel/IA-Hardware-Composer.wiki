@@ -1,5 +1,3 @@
-# IA-Hardware Composer
-
 ## Welcome to the IA-Hardware Composer project!
 
 ### Contributing to the project
