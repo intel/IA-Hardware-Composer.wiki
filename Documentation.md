@@ -1,4 +1,4 @@
-# Documentation
+# Doxygen Documentation
 
 In order to facilitate newcomers to this open source project, we encourage
 documentation on any newly added or modified features, files, methods, and
