@@ -1,4 +1,4 @@
-# Conformance Scripts
+# Conformance Scripts and Commit Messages
 
 ## Cppcheck
 First ensure that cppcheck is installed on your system -- to install cppcheck on
